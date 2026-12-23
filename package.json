@@ -1,0 +1,25 @@
+{
+  "name": "@chris/brand",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The Vessel logo (a trine; animated + still) and its assets. This system's branding: ships with it. ui and design-system stay unbranded and take the logo as an input.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./assets/*": "./assets/*"
+  },
+  "files": ["src", "assets"],
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "gsap": "^3",
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "gsap": "^3",
+    "react": "^19",
+    "typescript": "^5"
+  }
+}
